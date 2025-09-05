@@ -1,4 +1,4 @@
-<h3>DEv BY Rajat Mishra</h3>
+<h3>DEV BY Rajat Mishra</h3>
 
 ## 🎯 How to Play
 1. Open `index.html` in your browser.
